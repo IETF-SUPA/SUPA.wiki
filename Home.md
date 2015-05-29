@@ -8,11 +8,13 @@ Area:	Operations and Management Area (ops)
 
 State:	BOF
 
-Charter(proposed): https://github.com/IETF-SUPA/SUPA/wiki/Charter
-
 Chairs:	 Dan Romascanu; Tina Tsou 
 
 Area Director:	 Benoit Claise 
+
+Charter(proposed): https://github.com/IETF-SUPA/SUPA/wiki/Charter
+
+Draft list: http://datatracker.ietf.org/wg/supa/documents/
 
 Mailing list:	Address	supa@ietf.org
 
@@ -20,4 +22,3 @@ To subscribe:	https://www.ietf.org/mailman/listinfo/supa
 
 Archive:	http://www.ietf.org/mail-archive/web/supa/
 
-Draft List: http://datatracker.ietf.org/wg/supa/documents/

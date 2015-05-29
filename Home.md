@@ -1,6 +1,5 @@
 Welcome to the SUPA wiki!
 
-# WG	
 Name:	Simplified Use of Policy Abstractions  
 
 Acronym:	supa

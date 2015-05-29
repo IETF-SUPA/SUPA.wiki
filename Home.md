@@ -1,21 +1,26 @@
 Welcome to the SUPA wiki!
 
-This page shows everything about SUPA.
-WG	
-Name	Simplified Use of Policy Abstractions
-Acronym	supa
-Area	Operations and Management Area (ops)
-State	BOF
+# WG	
+Name:	Simplified Use of Policy Abstractions  
 
-Personnel	
-Chairs	 Dan Romascanu; Tina Tsou 
-Area Director	 Benoit Claise 
-Mailing list	Address	supa@ietf.org
-To subscribe	https://www.ietf.org/mailman/listinfo/supa
-Archive	http://www.ietf.org/mail-archive/web/supa/
+Acronym:	supa
 
-Charter
+Area:	Operations and Management Area (ops)
 
-Draft List
+State:	BOF
 
+# Personnel	
+Chairs:	 Dan Romascanu; Tina Tsou 
+
+Area Director:	 Benoit Claise 
+
+Mailing list:	Address	supa@ietf.org
+
+To subscribe:	https://www.ietf.org/mailman/listinfo/supa
+
+Archive:	http://www.ietf.org/mail-archive/web/supa/
+
+# Charter
+
+# Draft List
 http://datatracker.ietf.org/wg/supa/documents/

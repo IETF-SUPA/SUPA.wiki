@@ -9,6 +9,8 @@ Area:	Operations and Management Area (ops)
 
 State:	BOF
 
+Charter(proposed): https://github.com/IETF-SUPA/SUPA/wiki/Charter
+
 # Personnel	
 Chairs:	 Dan Romascanu; Tina Tsou 
 
@@ -19,8 +21,6 @@ Mailing list:	Address	supa@ietf.org
 To subscribe:	https://www.ietf.org/mailman/listinfo/supa
 
 Archive:	http://www.ietf.org/mail-archive/web/supa/
-
-# Charter
 
 # Draft List
 http://datatracker.ietf.org/wg/supa/documents/

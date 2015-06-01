@@ -36,6 +36,26 @@ Q7: What is an example of SUPA applicability?
 
 Q8: What is the connection with the intent-based policy?
     John mentioned that intent = declarative. You should expand on that.
+- Intent is a declarative formalism that defines WHAT an entity (e.g., an application or operator) requires from a network, but not HOW the network should implement that request. Intent MAY have associated constraints that restrict the behavior of the intent. Intent is the opposite of imperative, or prescriptive, policy rules. It has the following characteristics and behavior:
+  - Intent is invariant with respect to implementation
+  - Intent is invariant with respect to the management entity that is translating intent to a form that a device can understand
+  - Intent is portable across implementation choices and changes
+  - Intent is NOT altered by a failed device
+  - Intent defines its own context, so that it can understand across different management entities
+
+Characteristics of non-intent (declarative) policies:
+  - Contain technology-specific references (e.g., a particular device, or a port number, or a protocol id, or an IP address)
+  - Defines or references commands and/or settings
+  - Changes when different
+    - ports, protocols, or other technology-specific choices are made
+    - network providers or equipment manufacturers are made
+    - technology-specific mechanisms fail
+  - Does NOT contain context, so it must be EMBEDDED in a configuration file at a particular point where its context is defined
+
+- Example of an intent-based policy:
+    When anyone from Marketing accesses the Internet, perform IDP and balance traffic from this group
+- Example of a non-intent-based policy:
+    Match: 5-tuple-A, Action: forward on port 12, use IDP system B, use load-balancer 3
 
 Q9: Is there a proposed charter?
     http://cnds.eecs.jacobs-university.de/users/schoenw/supa/

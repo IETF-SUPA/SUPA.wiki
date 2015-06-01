@@ -1,4 +1,4 @@
-Q1: What is SUPA (in one or two paragraphs)?
+Q1: What is SUPA scope (in one or two paragraphs)?
 If you can't explain it in one or two paragraphs, let's have a link to the current proposed charter.
 
 Q2 : What is the distinct value that the SUPA proposed scope of work brings? In a few more words - what does SUPA do that other WGs in the IETF do not do? What does the IETF gain by chartering a SUPA WG? What will be lost by not chartering it? 
@@ -32,3 +32,6 @@ Q6: If RFC3060 and RFC3460 failed, why will SUPA succeed?
 - RFC3060 and RFC3460 did not address a common implementation (YANG did not exist at the time). In contrast, SUPA is chartered to produce generic YANG models that can drive implementations.
 
 Q7: What is an example of SUPA applicability?
+
+Q8: What is the connection with the intent-based policy?
+    John mentioned that intent = declarative. You should expand on that.

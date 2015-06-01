@@ -1,4 +1,5 @@
 Q1: What is SUPA (in one or two paragraphs)?
+If you can't explain it in one or two paragraphs, let's have a link to the current proposed charter.
 
 Q2 : What is the distinct value that the SUPA proposed scope of work brings? In a few more words - what does SUPA do that other WGs in the IETF do not do? What does the IETF gain by chartering a SUPA WG? What will be lost by not chartering it? 
 - SUPA provides a generic infrastructure that allows for policies to be expressed over specific data models (specific to transport, or to services, etc.) - ADD explicit text that says this, deliverable (do we need a 'framework document'?)

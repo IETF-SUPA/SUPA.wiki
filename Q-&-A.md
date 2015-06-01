@@ -8,14 +8,16 @@ Q2 : How does the SUPA proposed scope of work relate to the other policy modelli
 - other policy work in the IETF is technology specific. SUPA abstracts the operations defined in technology specific models allowing for re-usage - ex. ACLs, or access rules - ADD text to the charter, explain how it's done, what it saves
 - decouples the (abstract) information model from technology specific data models
 
-Q3: Why does SUPA want to work on an information model at the time the IETF moves away from information models to focus on data models?
+Q3: Should the different policy modelling efforts in the IETF halt until the SUPA deliverables are completed?
+
+Q4: Why does SUPA want to work on an information model at the time the IETF moves away from information models to focus on data models?
 - YANG models are proliferating. However, each YANG model is being worked on in relative isolation. This risks:
   - defining the same concepts in different ways
   - not reusing previous work
 - An information model can be used to define common vocabulary and concepts that will help any implementation (including YANG data models) to better interoperate.
 - The information model defines object classes and metadata, enabling the characteristics and behavior of such classes to be described and prescribed. This is difficult to do in an interoperable way with data models, since data models are, by definition, technology-specific.
 
-Q4: What is the difference between SUPA and previous RFCs (e.g., 3060, 3460)?
+Q5: What is the difference between SUPA and previous RFCs (e.g., 3060, 3460)?
 The following is a short list of main differences between SUPA and RFC3060/RFC3460:
 - RFC3060 and RFC3460 are NOT strictly technology-neutral - they are in fact tightly bound to a corresponding definition of the DMTF CIM. Since that definition relies of relational concepts (e.g., keys and weak relationships), the CIM is in reality a data model (not an information model) according to RFC3198. Note also that the definition of policy rules in RFC3060 and RFC3460 is significantly different now in the DMTF CIM than when these RFCs were written. In contrast, SUPA is truly technology-neutral.
 - RFC3060 and RFC3460 do NOT define an ECA policy rule; they define a CA (condition-action) rule. This means that there is no mechanism for the system to trigger when a Policy Rule should be evaluated (because there is no event clause). This makes it very difficult for applications that are dynamically creating policy rules to be written. In contrast, SUPA defines an ECA rule with metadata; the metadata can be used to describe and prescribe behavior of the policy rule.
@@ -24,14 +26,14 @@ The following is a short list of main differences between SUPA and RFC3060/RFC34
 - RFC3060 and RFC3460 do NOT use software patterns. This makes their design brittle and hard to extend. For example, the composite pattern is a common design pattern that enables hierarchies to be built. RFC3060 and RFC3460 do NOT use this pattern; in contrast, SUPA does. SUPA also uses other patterns to make its design extensible and easier to understand.
 - Other, lower level technical problems, are in the process of being documented.
 
-Q5: If RFC3060 and RFC3460 failed, why will SUPA succeed?
+Q6: If RFC3060 and RFC3460 failed, why will SUPA succeed?
 - RFC3060 and RFC3460 did not integrate with existing technology. There were too many new concepts; the implementation was centric to the DMTF CIM, and hence carried a number of implementation choices that were specific to the DMTF and not general purpose in nature. In contrast, SUPA is being implemented in conjunction with its specification.
 - RFC3060 and RFC3460 did not address a common implementation (YANG did not exist at the time). In contrast, SUPA is chartered to produce generic YANG models that can drive implementations.
 
-Q6: What is an example of SUPA applicability?
+Q7: What is an example of SUPA applicability?
 
-Q7: What is the connection with the intent-based policy?
+Q8: What is the connection with the intent-based policy?
     John mentioned that intent = declarative. You should expand on that.
 
-Q8: Is there a proposed charter?
+Q9: Is there a proposed charter?
     http://cnds.eecs.jacobs-university.de/users/schoenw/supa/

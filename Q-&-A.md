@@ -10,6 +10,24 @@ Q3 : How does the SUPA proposed scope of work relate to the other policy modelli
 - other policy work in the IETF is technology specific. SUPA abstracts the operations defined in technology specific models allowing for re-usage - ex. ACLs, or access rules - ADD text to the charter, explain how it's done, what it saves
 - decouples the (abstract) information model from technology specific data models
 
-Q4: What is an exmaple of SUPA applicability?
+Q4: Why does SUPA want to work on an information model at the time the IETF moves away from information models to focus on data models?
+- YANG models are proliferating. However, each YANG model is being worked on in relative isolation. This risks:
+  - defining the same concepts in different ways
+  - not reusing previous work
+- An information model can be used to define common vocabulary and concepts that will help any implementation (including YANG data models) to better interoperate.
+- The information model defines object classes and metadata, enabling the characteristics and behavior of such classes to be described and prescribed. This is difficult to do in an interoperable way with data models, since data models are, by definition, technology-specific.
 
-Q5: Why does SUPA want to work on an information model at the time the IETF moves away from information models to focus on data models?
+Q5: What is the difference between SUPA and previous RFCs (e.g., 3060, 3460)?
+The following is a short list of main differences between SUPA and RFC3060/RFC3460:
+- RFC3060 and RFC3460 are NOT strictly technology-neutral - they are in fact tightly bound to a corresponding definition of the DMTF CIM. Since that definition relies of relational concepts (e.g., keys and weak relationships), the CIM is in reality a data model (not an information model) according to RFC3198. Note also that the definition of policy rules in RFC3060 and RFC3460 is significantly different now in the DMTF CIM than when these RFCs were written. In contrast, SUPA is truly technology-neutral.
+- RFC3060 and RFC3460 do NOT define an ECA policy rule; they define a CA (condition-action) rule. This means that there is no mechanism for the system to trigger when a Policy Rule should be evaluated (because there is no event clause). This makes it very difficult for applications that are dynamically creating policy rules to be written. In contrast, SUPA defines an ECA rule with metadata; the metadata can be used to describe and prescribe behavior of the policy rule.
+- RFC3060 and RFC3460 do NOT define any other type of policy rule (e.g., declarative), nor do they have the provision for doing so. In contrast, SUPA is defining two types of Logic Statements; both of these can be used to implement declarative (e.g., intent-based) policies.
+- RFC3060 and RFC3460 do NOT define metadata. They also do not define what are commonly called policy subject(s) and policy target(s), which are needed to implement deontic logic. In contrast, SUPA will define all three of these entities.
+- RFC3060 and RFC3460 do NOT use software patterns. This makes their design brittle and hard to extend. For example, the composite pattern is a common design pattern that enables hierarchies to be built. RFC3060 and RFC3460 do NOT use this pattern; in contrast, SUPA does. SUPA also uses other patterns to make its design extensible and easier to understand.
+- Other, lower level technical problems, are in the process of being documented.
+
+Q6: If RFC3060 and RFC3460 failed, why will SUPA succeed?
+- RFC3060 and RFC3460 did not integrate with existing technology. There were too many new concepts; the implementation was centric to the DMTF CIM, and hence carried a number of implementation choices that were specific to the DMTF and not general purpose in nature. In contrast, SUPA is being implemented in conjunction with its specification.
+- RFC3060 and RFC3460 did not address a common implementation (YANG did not exist at the time). In contrast, SUPA is chartered to produce generic YANG models that can drive implementations.
+
+Q7: What is an example of SUPA applicability?

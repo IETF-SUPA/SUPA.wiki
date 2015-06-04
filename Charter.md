@@ -1,4 +1,4 @@
-SUPA CHARTER PROPOSAL (2015-06-01)
+SUPA CHARTER PROPOSAL (2015-06-02)
 
 The rapid growth in the variety and importance of traffic flowing over
 increasingly complex enterprise and service provider network
@@ -65,7 +65,12 @@ List of work items:
    management framework and how it relates to existing work of the
    IETF.
 
-2) A generic policy information model consisting of a base policy
+2) A use cases document providing a number of examples that
+   demonstrate how the generic policy models can be used to express
+   policies that are relevant for network operators. The examples may
+   tie into network service models developed by other working groups.
+
+3) A generic policy information model consisting of a base policy
    information model for representing policy management concepts
    independent of the type or structure of a policy, an extension of
    the base policy information model for defining policy rules
@@ -73,21 +78,20 @@ List of work items:
    of the base policy information model for defining policy rules
    according to a declarative, or intent-based, paradigm.
 
-3) A set of YANG data models that express the concepts defined in the
+4) A set of YANG data models that express the concepts defined in the
    generic policy information model in concrete data models. These
    models will be designed to be generic and extensible.
-
-4) A use cases document providing a number of examples that
-   demonstrate how the generic policy models can be used to express
-   policies that are relevant for network operators. The examples may
-   tie into network service models developed by other working groups.
 
 The working group will decide how the work items are best mapped into
 deliverables.
    
-The working group will coordinate with the L3SM working group working
-on layer 3 VPN service models, and the I2RS working group working on
-generic network topology models.
+The working group will communicate with the L3SM working group working
+on layer 3 VPN service models and the I2RS working group working on
+generic network topology models in the context of the use cases.
 
 The working group will communicate with other SDOs (MEF, TMF, ETSI)
 that are working on related issues.
+
+Milestones:
+
+TBD

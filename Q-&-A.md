@@ -19,8 +19,11 @@ Q4: Why does SUPA want to work on an information model at the time the IETF move
 - YANG models are proliferating. However, each YANG model is being worked on in relative isolation. This risks:
   - defining the same concepts in different ways
   - not reusing previous work
+     * UNCLEAR why an information model helps here. The long-term goal of the SUPA proposition is a set of data models that provide re-usable components for, or sit on top of, application-specific data models that require to use policy. In that case there would be no further need to define the same concepts in any other data models, and it would be clear what previous work (that from SUPA) should be used. How does an information model help with this?
 - An information model can be used to define common vocabulary and concepts that will help any implementation (including YANG data models) to better interoperate.
+   * UNCLEAR. The suggestion appears to be two-fold. That an information model will help with the development of policy-related data models in languages other than YANG: are we really planning that in scope? And that YANG data models will interoperate better if there is an over-arching information model: but this implies that a) the data model will not include adequate explanation, b) the plan is for multiple, application-specific policy data models, whereas the other text implies a common policy data model that is re-used.
 - The information model defines object classes and metadata, enabling the characteristics and behavior of such classes to be described and prescribed. This is difficult to do in an interoperable way with data models, since data models are, by definition, technology-specific.
+   * UNCLEAR. I don't see why data models are technology-specific by definition. Is it not possible to produce a data model for the concept of policy? Read in conjunction with the answer to Q2 it appears that you *only* want to work on information models.
 
 Q5: What is the difference between SUPA and previous RFCs (e.g., 3060, 3460)?
 The following is a short list of main differences between SUPA and RFC3060/RFC3460:

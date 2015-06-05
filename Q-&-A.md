@@ -3,6 +3,8 @@ Q1 : What is the distinct value that the SUPA proposed scope of work brings? In 
 - will achieve an optimization and reduction in the amount of policy work (policy data models) in the IETF - ADD explicit text that says this
 - the framework is generic and extensible - the charter needs to show that feasibility will be demonstrated by writing the framework and deriving two information models (ECA and declarative/intent-based statements, and the respective YANG data models
 - no other WG in the IETF focuses on the north-bound interfaces between manager and controller
+* UNCLEAR "manager" of what? "controller" of what? Where does "orchestrator" fit in? Is there an SDN reference model assumed? And is this statement true anyway? Perhaps you are hiding behind "focuses", but other WGs are working on YANG models that have an overlap - these are the models that would use your work if it was already complete.
+
 
 Q2 : How does the SUPA proposed scope of work relate to the other policy modelling efforts ongoing in the IETF? Does it help, does it avoid duplication? 
 - other policy work in the IETF is technology specific. SUPA abstracts the operations defined in technology specific models allowing for re-usage - ex. ACLs, or access rules - ADD text to the charter, explain how it's done, what it saves

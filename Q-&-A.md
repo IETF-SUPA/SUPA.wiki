@@ -26,7 +26,8 @@ Q4: Why does SUPA want to work on an information model at the time the IETF move
    * UNCLEAR. I don't see why data models are technology-specific by definition. Is it not possible to produce a data model for the concept of policy? Read in conjunction with the answer to Q2 it appears that you *only* want to work on information models, although Q6 is quite clear about producing generic YANG models.
 
 Q5: What is the difference between SUPA and previous RFCs (e.g., 3060, 3460)?
-   * tl;dnr! Is it possible to summarise this explanation in a way that a manager might understand?
+    * tl;dnr! Is it possible to summarise this explanation in a way that a manager might understand?
+
 The following is a short list of main differences between SUPA and RFC3060/RFC3460:
 - RFC3060 and RFC3460 are NOT strictly technology-neutral - they are in fact tightly bound to a corresponding definition of the DMTF CIM. Since that definition relies of relational concepts (e.g., keys and weak relationships), the CIM is in reality a data model (not an information model) according to RFC3198. Note also that the definition of policy rules in RFC3060 and RFC3460 is significantly different now in the DMTF CIM than when these RFCs were written. In contrast, SUPA is truly technology-neutral.
 - RFC3060 and RFC3460 do NOT define an ECA policy rule; they define a CA (condition-action) rule. This means that there is no mechanism for the system to trigger when a Policy Rule should be evaluated (because there is no event clause). This makes it very difficult for applications that are dynamically creating policy rules to be written. In contrast, SUPA defines an ECA rule with metadata; the metadata can be used to describe and prescribe behavior of the policy rule.

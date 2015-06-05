@@ -13,6 +13,7 @@ Q2 : How does the SUPA proposed scope of work relate to the other policy modelli
 Q3: Should the different policy modelling efforts in the IETF halt until the SUPA deliverables are completed?
 - NO.
 - Policy is used by a range of different actors. Policy can also be embedded in a device, or defined external to the device and translated to a more specific form that a device can understand. As the SUPA information model is being developed, it is important that SUPA examine other policy-related efforts from other WGs and ensure that its information model, and derived generic YANG models, can assist the efforts from these other WGs.
+  * UNCLEAR What form will this assistance take? Will you say to other WGs "come and read our drafts"? Will you say "We are developing a core abstract model that you should re-use"? Will you suggest that other WGs change their work to bring it in line with your abstract models? Or what?
 
 Q4: Why does SUPA want to work on an information model at the time the IETF moves away from information models to focus on data models?
 - YANG models are proliferating. However, each YANG model is being worked on in relative isolation. This risks:

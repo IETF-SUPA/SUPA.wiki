@@ -15,8 +15,9 @@ Area Director:	 Benoit Claise
 Charter(proposed): https://github.com/IETF-SUPA/SUPA/wiki/Charter
 
 Relevant drafts:  
-* 1. one I-D explains things well
-  * -Converged from
+* 1. one I-D that explains the SUPA value proposition:
+     - http://datatracker.ietf.org/doc/draft-klyus-supa-proposition/
+  * This draft was converged from
     * -http://datatracker.ietf.org/doc/draft-karagiannis-supa-problem-statement/
     * -http://datatracker.ietf.org/doc/draft-bi-supa-gap-analysis/
     * -​http://datatracker.ietf.org/doc/draft-zhou-supa-framework/

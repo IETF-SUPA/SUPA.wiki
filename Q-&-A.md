@@ -42,6 +42,13 @@ Q6: If RFC3060 and RFC3460 failed, why will SUPA succeed?
 - RFC3060 and RFC3460 did not address a common implementation (YANG did not exist at the time). In contrast, SUPA is chartered to produce generic YANG models that can drive implementations.
 
 Q7: What is an example of SUPA applicability?
+- Dynamic service chaining. Currently, service chaining functions are statically defined, and use static data (e.g., the values in a 5- or 6-tuple) to steer traffic. If the condition that triggers the evaluation of the service chain is not matched, then nothing can be done.
+Policy makes this situation more flexible and scalable.
+  - Policy abstracts the condition and the action, making them substitutable at runtime and not hard-wired
+  - ECA policy rules standardize logic to control the behavior of how functions in the service chain interact
+  - Declarative (intent-based) policy statements defines what should be done, not how it should be done, and are less prone to technology- and vendor-specific implementation problems.
+
+- Policies define behavior that are independent of specific services and resources, and hence, can be used to define configurations for existing IETF frameworks.
 
 Q8: What is the connection with the intent-based policy?
     John mentioned that intent = declarative. You should expand on that.
@@ -69,3 +76,4 @@ Characteristics of non-intent (declarative) policies:
 Q9: Is there a proposed charter?
     http://cnds.eecs.jacobs-university.de/users/schoenw/supa/
 * UNCLEAR. The home page of this wiki points at https://github.com/IETF-SUPA/SUPA/wiki/Charter for the charter. Which is the master working copy?
+- Answer:  http://cnds.eecs.jacobs-university.de/users/schoenw/supa/supa-charter-2015-06-02.txt (the latest one).

@@ -14,6 +14,7 @@ Area Director:	 Benoit Claise
 
 Charter(proposed): https://github.com/IETF-SUPA/SUPA/wiki/Charter
 
+Internet Drafts:
 * Value proposition: http://datatracker.ietf.org/doc/draft-klyus-supa-proposition/
 
   This draft was converged from

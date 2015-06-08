@@ -1,6 +1,6 @@
 Q1 : What is the distinct value that the SUPA proposed scope of work brings? In a few more words - what does SUPA do that other WGs in the IETF do not do? What does the IETF gain by chartering a SUPA WG? What will be lost by not chartering it?
 <the first bullet was reworded to reply to "ADD explicit text that says this, deliverable (do we need a 'framework document'?)">
-- SUPA provides a generic infrastructure that defines policies to control the configuration of network elements. The configuration is independent of domain, and results in YANG data models. This is described in the framework draft. (specific to transport, or to services, etc.)
+- SUPA provides a generic infrastructure that defines policies to control the configuration of network elements. The configuration is independent of domain, and results configurations according to YANG data models. This is described in the value proposition draft.
 - will achieve an optimization and reduction in the amount of policy work (policy data models) in the IETF
   - ADD explicit text that says this
     <I assume that this means add to the charter?>

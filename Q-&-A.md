@@ -87,5 +87,5 @@ Characteristics of non-intent (declarative) policies:
 
 Q9: Is there a proposed charter?
     http://cnds.eecs.jacobs-university.de/users/schoenw/supa/
-* UNCLEAR. The home page of this wiki points at https://github.com/IETF-SUPA/SUPA/wiki/Charter for the charter. Which is the master working copy?
-- Answer:  http://cnds.eecs.jacobs-university.de/users/schoenw/supa/supa-charter-2015-06-02.txt (the latest one).
+    (please pick the latest version)
+

@@ -1,32 +1,44 @@
-Q1 : What is the distinct value that the SUPA proposed scope of work brings? In a few more words - what does SUPA do that other WGs in the IETF do not do? What does the IETF gain by chartering a SUPA WG? What will be lost by not chartering it? 
-- SUPA provides a generic infrastructure that allows for policies to be expressed over specific data models (specific to transport, or to services, etc.) - ADD explicit text that says this, deliverable (do we need a 'framework document'?)
-- will achieve an optimization and reduction in the amount of policy work (policy data models) in the IETF - ADD explicit text that says this
+Q1 : What is the distinct value that the SUPA proposed scope of work brings? In a few more words - what does SUPA do that other WGs in the IETF do not do? What does the IETF gain by chartering a SUPA WG? What will be lost by not chartering it?
+<the first bullet was reworded to reply to "ADD explicit text that says this, deliverable (do we need a 'framework document'?)">
+- SUPA provides a generic infrastructure that defines policies to control the configuration of network elements. The configuration is independent of domain, and results in YANG data models. This is described in the framework draft. (specific to transport, or to services, etc.)
+- will achieve an optimization and reduction in the amount of policy work (policy data models) in the IETF
+  - ADD explicit text that says this
+    <I assume that this means add to the charter?>
+
 - the framework is generic and extensible - the charter needs to show that feasibility will be demonstrated by writing the framework and deriving two information models (ECA and declarative/intent-based statements, and the respective YANG data models
 - no other WG in the IETF focuses on the north-bound interfaces between manager and controller
    * UNCLEAR "manager" of what? "controller" of what? Where does "orchestrator" fit in? Is there an SDN reference model assumed? And is this statement true anyway? Perhaps you are hiding behind "focuses", but other WGs are working on YANG models that have an overlap - these are the models that would use your work if it was already complete.
-
+     - answer: The definition of policy is independent of where it is located. Other WGs are working on embedding policy in the configuration of a network element; SUPA is working defining policies that can be interpreted outside of network elements.
 
 Q2 : How does the SUPA proposed scope of work relate to the other policy modelling efforts ongoing in the IETF? Does it help, does it avoid duplication? 
-- other policy work in the IETF is technology specific. SUPA abstracts the operations defined in technology specific models allowing for re-usage - ex. ACLs, or access rules - ADD text to the charter, explain how it's done, what it saves
-- decouples the (abstract) information model from technology specific data models
+- decouples the (abstract) information model from technology-specific data models
+- other policy work in the IETF is technology specific. SUPA abstracts the operations defined in technology specific models allowing for re-usage
+  - ADD text to the charter, explain how it's done, what it saves
 
 Q3: Should the different policy modelling efforts in the IETF halt until the SUPA deliverables are completed?
 - NO.
 - Policy is used by a range of different actors. Policy can also be embedded in a device, or defined external to the device and translated to a more specific form that a device can understand. As the SUPA information model is being developed, it is important that SUPA examine other policy-related efforts from other WGs and ensure that its information model, and derived generic YANG models, can assist the efforts from these other WGs.
   * UNCLEAR What form will this assistance take? Will you say to other WGs "come and read our drafts"? Will you say "We are developing a core abstract model that you should re-use"? Will you suggest that other WGs change their work to bring it in line with your abstract models? Or what?
+      - answer: we will NOT tell WGs what to do. Ideally, our drafts fit above the work that the other WGs are doing, capturing common concepts and simplifying their work. An analogy is generalizing a model (i.e., defining a common superclass to simplify the design of its subclasses).
 
 Q4: Why does SUPA want to work on an information model at the time the IETF moves away from information models to focus on data models?
 - YANG models are proliferating. However, each YANG model is being worked on in relative isolation. This risks:
   - defining the same concepts in different ways
   - not reusing previous work
      * UNCLEAR why an information model helps here. The long-term goal of the SUPA proposition is a set of data models that provide re-usable components for, or sit on top of, application-specific data models that require to use policy. In that case there would be no further need to define the same concepts in any other data models, and it would be clear what previous work (that from SUPA) should be used. How does an information model help with this?
+        - answer: an information model is independent of data repository, data definition language, query language, implementation language, and protocol. Hence, it is the mechanism for defining reusable concepts that all application-specific data models can use.
+
 - An information model can be used to define common vocabulary and concepts that will help any implementation (including YANG data models) to better interoperate.
    * UNCLEAR. The suggestion appears to be two-fold. That an information model will help with the development of policy-related data models in languages other than YANG: are we really planning that in scope? And that YANG data models will interoperate better if there is an over-arching information model: but this implies that a) the data model will not include adequate explanation, b) the plan is for multiple, application-specific policy data models, whereas the other text implies a common policy data model that is re-used.
+      - answer: An information model defines additional semantics that YANG does not define (in its current version). Such semantics depends on how the code is implemented, and the information model can give additional guidance for that implementation.
+
 - The information model defines object classes and metadata, enabling the characteristics and behavior of such classes to be described and prescribed. This is difficult to do in an interoperable way with data models, since data models are, by definition, technology-specific.
    * UNCLEAR. I don't see why data models are technology-specific by definition. Is it not possible to produce a data model for the concept of policy? Read in conjunction with the answer to Q2 it appears that you *only* want to work on information models, although Q6 is quite clear about producing generic YANG models.
+      - answer: RFC3198: "A mapping of the contents of an information model into a form that is specific to a particular type of data store or repository." SUPA is producing YANG policy models. YANG is, by definition, a technology-specific data model. The information model helps different YANG data models for different applications interoperate. Without SUPA, YANG data models built for one set of applications do not define common policies or metadata that enable them to interact with other YANG data models for other sets of applications.
 
 Q5: What is the difference between SUPA and previous RFCs (e.g., 3060, 3460)?
    * tl;dnr! Is it possible to summarise this explanation in a way that a manager might understand?
+      - SUPA is technology-neutral, previous RFCs weren't. SUPA defines a common structure from which multiple types of policy rules (e.g., ECA and declarative) can be defined and combined; this was not possible in previous RFCs. RFC3060 and RFC3460 do NOT define metadata, and do not enable policies to formally define obligation, permission, and related concepts. Finally, SUPA uses software patterns, which previous RFCs did not.
 
 The following is a short list of main differences between SUPA and RFC3060/RFC3460:
 - RFC3060 and RFC3460 are NOT strictly technology-neutral - they are in fact tightly bound to a corresponding definition of the DMTF CIM. Since that definition relies of relational concepts (e.g., keys and weak relationships), the CIM is in reality a data model (not an information model) according to RFC3198. Note also that the definition of policy rules in RFC3060 and RFC3460 is significantly different now in the DMTF CIM than when these RFCs were written. In contrast, SUPA is truly technology-neutral.
@@ -47,7 +59,6 @@ Policy makes this situation more flexible and scalable.
   - Policy abstracts the condition and the action, making them substitutable at runtime and not hard-wired
   - ECA policy rules standardize logic to control the behavior of how functions in the service chain interact
   - Declarative (intent-based) policy statements defines what should be done, not how it should be done, and are less prone to technology- and vendor-specific implementation problems.
-
 - Policies define behavior that are independent of specific services and resources, and hence, can be used to define configurations for existing IETF frameworks.
 
 Q8: What is the connection with the intent-based policy?

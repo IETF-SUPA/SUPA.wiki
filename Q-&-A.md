@@ -14,7 +14,7 @@ Q2 : How does the SUPA proposed scope of work relate to the other policy modelli
 - decouples the (abstract) information model from technology-specific data models
 - other policy work in the IETF is concerned with technology specific embedded policy (e.g. rules driving a packet filter or the rules driving route import or export)
 - SUPA focuses on policies that drive device configurations
-- Example: 'all SNMP agents in my network should drop all SNMP traffic unless it is originating or targeted to the management network' This policy rule leads after expansion of 'all SNMP agents' and 'management network' to packet filter rules that are subsequently installed in network elements (SUPA policy is driving embedded policy in this example)
+- Example: '_all SNMP agents in my network should drop all SNMP traffic unless it is originating or targeted to the management network_' This policy rule leads after expansion of 'all SNMP agents' and 'management network' to packet filter rules that are subsequently installed in network elements. (Note that SUPA policy is driving embedded policy in this example.)
 
 Q3: Should the different policy modelling efforts in the IETF halt until the SUPA deliverables are completed?
 - NO.

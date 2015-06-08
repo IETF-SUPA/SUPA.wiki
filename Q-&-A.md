@@ -86,6 +86,6 @@ Characteristics of non-intent (declarative) policies:
     Match: 5-tuple-A, Action: forward on port 12, use IDP system B, use load-balancer 3
 
 Q9: Is there a proposed charter?
-    http://cnds.eecs.jacobs-university.de/users/schoenw/supa/
-    (please pick the latest version)
+
+- The latest version of the charter is located at http://cnds.eecs.jacobs-university.de/users/schoenw/supa/
 

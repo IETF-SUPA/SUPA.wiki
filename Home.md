@@ -15,21 +15,6 @@ Area Director:	 Benoit Claise
 Charter:
 http://cnds.eecs.jacobs-university.de/users/schoenw/supa/supa-charter-2015-06-08.txt 
 
-Internet Drafts:
-* Value proposition: http://datatracker.ietf.org/doc/draft-klyus-supa-proposition/
-
-  This draft was converged from
-  - http://datatracker.ietf.org/doc/draft-karagiannis-supa-problem-statement/
-  - http://datatracker.ietf.org/doc/draft-bi-supa-gap-analysis/
-  - http://datatracker.ietf.org/doc/draft-zhou-supa-framework/
-  - http://datatracker.ietf.org/doc/draft-pentikousis-supa-mapping/ 
-
-* Information model: http://datatracker.ietf.org/doc/draft-strassner-supa-generic-policy-info-model/ 
-
-* Data model: TBD (a set of YANG data models that express the concepts defined in the generic policy information model in concrete data models. These models will be designed to be generic and extensible)
-
-  Converged from http://datatracker.ietf.org/doc/draft-wang-netmod-yang-policy-dm/ 
-
 Q&A: https://github.com/IETF-SUPA/SUPA/wiki/Q-&-A
 
 Mailing list:	supa@ietf.org

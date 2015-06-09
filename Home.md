@@ -10,7 +10,10 @@ State:	BOF
 
 Chairs:	 Dan Romascanu; Tina Tsou 
 
-Area Director:	 Benoit Claise 
+Area Director:	 Benoit Claise
+
+Charter:
+http://cnds.eecs.jacobs-university.de/users/schoenw/supa/supa-charter-2015-06-08.txt 
 
 Internet Drafts:
 * Value proposition: http://datatracker.ietf.org/doc/draft-klyus-supa-proposition/

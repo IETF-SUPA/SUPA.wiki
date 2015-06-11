@@ -1,23 +1,26 @@
 Q1 : What is the distinct value that the SUPA proposed scope of work brings? In a few more words - what does SUPA do that other WGs in the IETF do not do? What does the IETF gain by chartering a SUPA WG? What will be lost by not chartering it?
-<the first bullet was reworded to reply to "ADD explicit text that says this, deliverable (do we need a 'framework document'?)">
+- SUPA defines an interface to a network management function that takes high-level, possibly network-wide policies as input and creates element configuration snippets as output.
+- draft-klyus-supa-proposition-01, section 1, provides a summary of the value proposition of SUPA
 - SUPA provides a generic infrastructure that defines policies to control the configuration of network elements. The configuration is independent of domain, and results configurations according to YANG data models. This is described in the value proposition draft.
 - will achieve an optimization and reduction in the amount of policy work (policy data models) in the IETF
   - ADD explicit text that says this
-    <I assume that this means add to the charter?>
-
+    - added in draft-klyus-supa-proposition-01
 - the framework is generic and extensible - the charter needs to show that feasibility will be demonstrated by writing the framework and deriving two information models (ECA and declarative/intent-based statements, and the respective YANG data models
 - no other WG in the IETF focuses on the north-bound interfaces between manager and controller
    * UNCLEAR "manager" of what? "controller" of what? Where does "orchestrator" fit in? Is there an SDN reference model assumed? And is this statement true anyway? Perhaps you are hiding behind "focuses", but other WGs are working on YANG models that have an overlap - these are the models that would use your work if it was already complete.
      - answer: The definition of policy is independent of where it is located. Other WGs are working on embedding policy in the configuration of a network element; SUPA is working defining policies that can be interpreted outside of network elements.
 
-Q2 : How does the SUPA proposed scope of work relate to the other policy modelling efforts ongoing in the IETF? Does it help, does it avoid duplication? 
-- decouples the (abstract) information model from technology-specific data models
+Q2 : How does the SUPA proposed scope of work relate to the other policy modelling efforts ongoing in the IETF? Does it help, does it avoid duplication?
+- SUPA will learn from the policy work of existing WGs to ensure that the data models of SUPA are applicable. However, SUPA will not delay work in any existing WGs
+  - More specifically, existing WGs develop solutions to solve problems in their separate domains
+  - SUPA can abstract these results into a more generic and reusable form that all WGs can benefit from
+  - decouples the (abstract) information model from technology-specific data models
 - other policy work in the IETF is concerned with technology specific embedded policy (e.g. rules driving a packet filter or the rules driving route import or export)
 - SUPA focuses on policies that drive device configurations
-- Example: '_all SNMP agents in my network should drop all SNMP traffic unless it is originating or targeted to the management network_' This policy rule leads after expansion of 'all SNMP agents' and 'management network' to packet filter rules that are subsequently installed in network elements. (Note that SUPA policy is driving embedded policy in this example.)
+- Example: '_all SNMP agents in my network should drop all SNMP traffic unless it is originating or targeted to the management network_' This policy rule leads after expansion of 'all SNMP agents' and 'management network' to packet filter rules that are subsequently installed in network elements. (Note that SUPA policy is driving embedded policy (i.e., policy embedded in a configuration) in this example.)
 
 Q3: Should the different policy modelling efforts in the IETF halt until the SUPA deliverables are completed?
-- NO.
+- NO. See above.
 - Policy is used by a range of different actors. Policy can also be embedded in a device, or defined external to the device and translated to a more specific form that a device can understand. As the SUPA information model is being developed, it is important that SUPA examine other policy-related efforts from other WGs and ensure that its information model, and derived generic YANG models, can assist the efforts from these other WGs.
   * UNCLEAR What form will this assistance take? Will you say to other WGs "come and read our drafts"? Will you say "We are developing a core abstract model that you should re-use"? Will you suggest that other WGs change their work to bring it in line with your abstract models? Or what?
       - answer: we will NOT tell WGs what to do. Ideally, our drafts fit above the work that the other WGs are doing, capturing common concepts and simplifying their work. An analogy is generalizing a model (i.e., defining a common superclass to simplify the design of its subclasses).

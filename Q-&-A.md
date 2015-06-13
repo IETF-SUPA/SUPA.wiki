@@ -9,6 +9,7 @@ Q1 : What is the distinct value that the SUPA proposed scope of work brings? In 
 - no other WG in the IETF focuses on the north-bound interfaces between manager and controller
    * UNCLEAR "manager" of what? "controller" of what? Where does "orchestrator" fit in? Is there an SDN reference model assumed? And is this statement true anyway? Perhaps you are hiding behind "focuses", but other WGs are working on YANG models that have an overlap - these are the models that would use your work if it was already complete.
      - answer: The definition of policy is independent of where it is located. Other WGs are working on embedding policy in the configuration of a network element; SUPA is working defining policies that can be interpreted outside of network elements.
+       * The text of this answer is fine, but doesn't address the question raise by the initial text that says "no other WG focuses on the NBI between manager and controller". That statement is too bold without explanation of what you mean by "manager" and "controller". Maybe the way to read the answer is that the original text should be deleted.
 
 Q2 : How does the SUPA proposed scope of work relate to the other policy modelling efforts ongoing in the IETF? Does it help, does it avoid duplication?
 - SUPA will learn from the policy work of existing WGs to ensure that the data models of SUPA are applicable. However, SUPA will not delay work in any existing WGs

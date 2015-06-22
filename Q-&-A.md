@@ -1,4 +1,4 @@
-vQ1 : What is the distinct value that the SUPA proposed scope of work brings? In a few more words - what does SUPA do that other WGs in the IETF do not do? What does the IETF gain by chartering a SUPA WG? What will be lost by not chartering it?
+Q1 : What is the distinct value that the SUPA proposed scope of work brings? In a few more words - what does SUPA do that other WGs in the IETF do not do? What does the IETF gain by chartering a SUPA WG? What will be lost by not chartering it?
 - SUPA defines an interface to a network management function that takes high-level, possibly network-wide policies as input and creates element configuration snippets as output.
 - draft-klyus-supa-proposition-01, section 1, provides a summary of the value proposition of SUPA
 - SUPA provides a generic infrastructure that defines policies to control the configuration of network elements. The configuration is independent of domain, and results configurations according to YANG data models. This is described in the value proposition draft.

@@ -90,4 +90,4 @@ Q9: Is there a proposed charter?
 
 - The latest version of the charter is located at http://cnds.eecs.jacobs-university.de/users/schoenw/supa/
 
-Q10: Does SUPA stand for "Simplified Use of Policy Abstractions" or "Shared Unified Policy Automation"? Both can still be found in documents/emails posted since the initial BoF (Dallas). The latter seems to better represents the purpose (concept of policy framework sharing) while I see little "simplification" (unfortunately :-)). Also policy and automation words are kind of redundant (IMO) while abstractions (as an automation enabler) are key, so an alternative could be "Shared Unified Policy Abstractions".
+Q10: Does SUPA stand for "Simplified Use of Policy Abstractions" or "Shared Unified Policy Automation"? Both can still be found in documents/emails posted since the initial BoF (Dallas). The latter seems to better represent the purpose (concept of policy framework sharing) while I see little "simplification" (unfortunately :-)). Also policy and automation words are kind of redundant (IMO) while abstractions (as an automation enabler) are key, so an alternative could be "Shared Unified Policy Abstractions".

@@ -29,7 +29,7 @@ Q4: Why does SUPA want to work on an information model at the time the IETF move
 
 Q5: What is the difference between SUPA and previous RFCs (e.g., 3060, 3460)?
 
-      - SUPA is technology-neutral, previous RFCs weren't. SUPA defines a common structure from which multiple types of policy rules (e.g., ECA and declarative) can be defined and combined; this was not possible in previous RFCs. RFC3060 and RFC3460 do NOT define metadata, and do not enable policies to formally define obligation, permission, and related concepts. Finally, SUPA uses software patterns, which previous RFCs did not.
+- SUPA is technology-neutral, previous RFCs weren't. SUPA defines a common structure from which multiple types of policy rules (e.g., ECA and declarative) can be defined and combined; this was not possible in previous RFCs. RFC3060 and RFC3460 do NOT define metadata, and do not enable policies to formally define obligation, permission, and related concepts. Finally, SUPA uses software patterns, which previous RFCs did not.
 
 The following is a short list of main differences between SUPA and RFC3060/RFC3460:
 - RFC3060 and RFC3460 are NOT strictly technology-neutral - they are in fact tightly bound to a corresponding definition of the DMTF CIM. Since that definition relies of relational concepts (e.g., keys and weak relationships), the CIM is in reality a data model (not an information model) according to RFC3198. Note also that the definition of policy rules in RFC3060 and RFC3460 is significantly different now in the DMTF CIM than when these RFCs were written. In contrast, SUPA is truly technology-neutral.

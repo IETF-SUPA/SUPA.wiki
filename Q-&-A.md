@@ -84,4 +84,4 @@ Q10: Does SUPA stand for "Simplified Use of Policy Abstractions" or "Shared Unif
 
 - The acronyms stand for "Simplified Use of Policy Abstraction"
 - Both 'Simplified' and 'Shared' represent different aspects of the purpose. 'Shared' expresses the concept of policy framework sharing, while 'Simplified' shows one of the key advantages of creating the SUPA framework in the context of the IETF work. The team reached consensus that 'Simplified' should be used. 
- - Policy and automation words are kind of redundant, while abstractions (as an automation enabler) are key, so the team decided to go for "Abstractions".
+- Policy and automation words are kind of redundant, while abstractions (as an automation enabler) are key, so the team decided to go for "Abstractions".

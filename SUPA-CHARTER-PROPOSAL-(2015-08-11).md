@@ -10,8 +10,8 @@ SUPA will be designed to work with device, protocol, network, and service data m
  
 The SUPA working group will develop a model for expressing policy at different levels of abstraction.  Specifically, three models are envisioned: 
 (i)	a generic model that defines concepts and vocabulary needed by policy management independent of the form and content of the policy, 
-(ii)	(ii) a more specific model that refines the generic model to specify how to build policy rules of the event-condition-action paradigm, and 
-(iii)	(iii) the working group will investigate the practically of building policy rules that declaratively specify what goals to achieve (this is often called "intent-based" policy) but not how to achieve those goals and may create a model accordingly.
+(ii)	a more specific model that refines the generic model to specify how to build policy rules of the event-condition-action paradigm, and 
+(iii)	the working group will investigate the practically of building policy rules that declaratively specify what goals to achieve (this is often called "intent-based" policy) but not how to achieve those goals and may create a model accordingly.
  
 If the working group finds it necessary to work on an information model before the data model, to help provide guidance and derive the data models, it might do so. The working group will decide later whether the information model needs to be published as an RFC.
  

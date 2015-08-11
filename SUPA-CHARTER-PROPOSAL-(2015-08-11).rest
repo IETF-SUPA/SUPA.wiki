@@ -40,10 +40,17 @@ This working group will be a success when the SUPA policy constructs are re-used
 The working group will communicate with other SDOs (MEF, TMF, ETSI) that are working on related issues.
  
 Milestones:
-Date	Milestone 
+
+Date	    Milestone 
+
 Apr 2016    Submit to the IESG an Informational document specifying the scope of the policy-based management framework and how it relates to existing work of the IETF
+
 Apr 2016    Informational document defining the generic information model composed of policy concepts and vocabulary
-Jun 2016    Submit to the IESG a Standard Track document defining YANG data models consisting of a base policy model for representing policy management concepts, 
+
+Jun 2016    Submit to the IESG a Standard Track document defining YANG data models consisting of a base policy model for representing policy management concepts
+
 Jun 2016    Submit to the IESG a Standard Track document defining a YANG data model for defining policy rules according to the event-condition-action paradigm
+
 Aug 2016    Submit to the IESG an Informational document that describes SUPA applicability a few examples that demonstrate how the YANG policy data models can be used 
+
 Aug 2016    Discuss with the IESG possible re-chartering, including a YANG data model for defining policy rules according to a declarative, or intent-based, paradigm

@@ -1,3 +1,5 @@
+Note: A side by side Diff can be found at https://github.com/IETF-SUPA/SUPA/blob/master/Diff_SUPA_CHARTER1.pdf
+
 INTRODUCTION, paragraph 0:
 OLD:
 
